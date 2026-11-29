@@ -1,0 +1,44 @@
+/* Converted from order-page-style.css */
+
+.orders-page section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.orders-page h1 {
+  margin-bottom: 16px;
+}
+
+.order-list {
+  list-style: none;
+}
+
+.order {
+  margin-bottom: 14px;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  line-height: 1.6;
+}
+
+.order-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.order-items {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.order-items li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  border-top: 1px solid #e3e3e3;
+  font-size: 0.9em;
+}

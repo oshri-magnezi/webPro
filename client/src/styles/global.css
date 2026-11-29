@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #c9d6ff;
+  background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+  background-attachment: fixed;
+  font-family: 'Montserrat', Arial, sans-serif;
+  min-height: 100vh;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.page-loading {
+  text-align: center;
+  padding: 40px;
+}
+
+.error-text {
+  color: #c62828;
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+.success-text {
+  color: #2e7d32;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
